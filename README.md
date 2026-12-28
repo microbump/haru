@@ -4,7 +4,7 @@
 
 일정과 할 일, 남은 연차를 한눈에 볼 수 있는 Windows 바탕화면 달력입니다.
 
-**[Windows x64 설치 파일 받기](https://github.com/microbump/haru/releases/download/v1.0.0-rc.3/Haru_1.0.0-rc.3_x64-setup.exe)** · [패치 노트](https://github.com/microbump/haru/releases) · [문제 신고](https://github.com/microbump/haru/issues)
+**[소개 페이지와 데모 보기](https://microbump.github.io/haru/)** · **[Windows x64 설치 파일 받기](https://github.com/microbump/haru/releases/download/v1.0.0-rc.3/Haru_1.0.0-rc.3_x64-setup.exe)** · [패치 노트](https://github.com/microbump/haru/releases) · [문제 신고](https://github.com/microbump/haru/issues)
 
 > GitHub 계정 없이 받을 수 있습니다. 현재 버전은 정식 출시 전인 **1.0.0-rc.3**입니다.
 
